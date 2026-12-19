@@ -17,16 +17,66 @@ header{display:flex;align-items:center;justify-content:space-between;gap:16px;ma
 .notice{margin-top:16px;padding:12px 14px;border-radius:12px;background:#fff8e8;color:#76551a;font-size:12px;border:1px solid #f2e3bd}
 .modal-back{position:fixed;inset:0;background:#11182788;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.modal-back.show{display:flex}.modal{width:min(480px,100%);background:white;border-radius:18px;padding:22px}.modal h2{margin:0 0 6px}.modal label{display:block;font-size:13px;font-weight:650;margin:14px 0 6px}.modal input,.modal select{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px}.modal-foot{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.saved-list{display:flex;gap:8px;flex-wrap:wrap}.saved-chip{background:#eef3ff;border:1px solid #dce6ff;padding:8px 11px;border-radius:999px;font-size:12px}
 @media(max-width:800px){.shell{padding:15px}.layout{grid-template-columns:1fr}.stage{height:420px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}header{align-items:flex-start}.brand p{max-width:180px}}@media(max-width:420px){.top-actions .btn{padding:8px 10px;font-size:12px}.stage{height:390px}}
+
+/* Professional visual refinement */
+:root{--ink:#20232b;--muted:#747985;--line:#e9e5e1;--blue:#6551a5;--bg:#f7f5f2;--card:#fff}
+body{background:radial-gradient(ellipse at 12% 0%,#eee9f6 0,transparent 34%),var(--bg);color:var(--ink);letter-spacing:-.01em}
+.shell{max-width:1320px;padding:30px clamp(16px,3vw,42px) 48px}
+header{padding:17px 20px;background:#ffffffd9;border:1px solid #ebe7e2;border-radius:20px;box-shadow:0 8px 30px #33294d0a;margin-bottom:22px;backdrop-filter:blur(12px)}
+.logo{background:linear-gradient(145deg,#30284a,#7763ae);box-shadow:0 5px 14px #57457a30}
+.brand h1{font-size:21px;letter-spacing:-.04em;font-weight:760}
+.brand p{font-size:12px;letter-spacing:.015em}
+.btn{border-color:#e7e2dc;border-radius:11px;transition:transform .16s ease,box-shadow .16s ease,background .16s ease}
+.btn:hover{transform:translateY(-1px);box-shadow:0 5px 14px #27203412}
+.btn:focus-visible,.tab:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b9a9e7;outline-offset:2px}
+.btn.primary{background:#5d4a96;border-color:#5d4a96}
+.btn.primary:hover{background:#4f3e83}
+.tabs{padding:2px 2px 16px}
+.tab{border-color:#e8e3de;background:#ffffffc9;font-size:13px;font-weight:600;padding:9px 16px;transition:all .16s ease}
+.tab.active{background:#302847;border-color:#302847;box-shadow:0 4px 12px #30284720}
+.layout{gap:20px}
+.panel{border-color:#e9e5e1;border-radius:20px;box-shadow:0 10px 34px #3028470a;overflow:hidden}
+.panel-head{padding:19px 21px;background:linear-gradient(180deg,#fff,#fdfcfb);border-bottom-color:#efebe7}
+.panel-head h2{font-size:15px;font-weight:750;letter-spacing:-.015em}
+.sub{color:#85818b}
+.library-body{padding:18px 20px 22px}
+.tools input,.tools select{background:#fcfbfa;border-color:#e8e3de;border-radius:11px}
+.tools input:focus,.modal input:focus,.modal select:focus{border-color:#9d8bc9;outline:3px solid #eee9f8}
+.grid{gap:13px}
+.item{border-color:#eee9e4;border-radius:15px;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.item:hover{transform:translateY(-2px);box-shadow:0 9px 22px #30284712}
+.thumb{background:linear-gradient(145deg,#f8f6f3,#efedf2)}
+.item-info{padding:11px 12px}
+.item-info strong{font-size:13px}
+.item.selected{outline:2px solid #7662ad;border-color:#7662ad}
+.dressing{padding:18px}
+.stage{height:480px;border:1px solid #eeebf0;background:radial-gradient(ellipse at 50% 36%,#fff 0,#f2eff7 58%,#eae6f0 100%);border-radius:17px}
+.stage:before{width:260px;height:420px;background:#ffffff80}
+.person{filter:drop-shadow(0 10px 15px #25203312)}
+.head,.neck,.torso,.arm,.leg{background:#4c4855}
+.stage-note{font-size:11px;letter-spacing:.025em;color:#8b8792}
+.slot{border-color:#e5dfe9;background:#fbfafc;border-radius:12px}
+.slot.active{border-color:#9b88c9;background:#f3effa}
+.dress-actions{gap:9px}
+.dress-actions .btn{font-size:13px}
+.notice{background:#f8f5fb;border-color:#e8e0f2;color:#665778;border-radius:13px;line-height:1.55}
+.empty{background:#fcfbfa;border-color:#ddd6e7;border-radius:15px}
+.modal{border:1px solid #eee9e4;box-shadow:0 24px 70px #1e193333;border-radius:20px}
+.modal input,.modal select{border-color:#e8e3de;border-radius:11px}
+.saved-chip{background:#f3eff9;border-color:#e6def2;color:#51426f}
+@media(max-width:800px){.shell{padding:14px 12px 30px}header{padding:14px;border-radius:16px}.panel{border-radius:17px}.stage{height:430px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+
 </style>
 </head>
 <body><div class="shell">
-<header><div class="brand"><div class="logo">✳</div><div><h1>My Digital Closet</h1><p>Your wardrobe, ready to mix and match.</p></div></div><div class="top-actions"><button class="btn" id="baseBtn">Add mannequin photo</button><button class="btn primary" id="addBtn">＋ Add clothes</button></div></header>
+<header><div class="brand"><div class="logo">✳</div><div><h1>My Digital Closet</h1><p>A considered space for every piece you own.</p></div></div><div class="top-actions"><button class="btn" id="baseBtn">Add mannequin photo</button><button class="btn primary" id="addBtn">＋ Add clothes</button></div></header>
 <nav class="tabs" id="tabs"></nav>
 <main class="layout">
-<section class="panel"><div class="panel-head"><div><h2>My clothing library</h2><div class="sub" id="count">0 pieces in your closet</div></div><span class="sub">Select a piece to try it on</span></div><div class="library-body"><div class="tools"><input id="search" placeholder="Search your clothes…"><select id="sort" style="border:1px solid var(--line);border-radius:10px;padding:8px"><option value="new">Newest</option><option value="az">A–Z</option></select></div><div class="grid" id="grid"></div></div></section>
-<section class="panel"><div class="panel-head"><div><h2>Virtual dressing room</h2><div class="sub">Build a look one piece at a time</div></div><button class="btn" id="clearBtn">Clear look</button></div><div class="dressing"><div class="stage" id="stage"><div class="person" id="person"><div class="head"></div><div class="neck"></div><div class="arm left"></div><div class="arm right"></div><div class="torso"></div><div class="leg left"></div><div class="leg right"></div></div><div class="stage-note">Choose clothing from your library to layer it onto the mannequin</div></div><div class="outfit-row" id="slots"></div><div class="dress-actions"><button class="btn" id="prevBtn">← Previous</button><button class="btn" id="nextBtn">Next →</button><button class="btn primary" id="saveBtn">Save outfit</button></div><div style="margin-top:16px"><strong style="font-size:13px">Saved outfits</strong><div class="saved-list" id="saved" style="margin-top:8px"><span class="sub">No saved outfits yet.</span></div></div><div class="notice"><b>Preview note:</b> This starter version layers your uploaded clothing photos over a mannequin as a visual mock-up. Photorealistic AI virtual try-on (preserving your exact pose and fitting garments naturally) needs a connected try-on AI service; it is not simulated here.</div></div></section>
+<section class="panel"><div class="panel-head"><div><h2>Wardrobe library</h2><div class="sub" id="count">0 pieces in your closet</div></div><span class="sub">Select a piece to try it on</span></div><div class="library-body"><div class="tools"><input id="search" placeholder="Search your clothes…"><select id="sort" style="border:1px solid var(--line);border-radius:10px;padding:8px"><option value="new">Newest</option><option value="az">A–Z</option></select></div><div class="grid" id="grid"></div></div></section>
+<section class="panel"><div class="panel-head"><div><h2>Outfit studio</h2><div class="sub">Compose, compare, and save your looks</div></div><button class="btn" id="clearBtn">Clear look</button></div><div class="dressing"><div class="stage" id="stage"><div class="person" id="person"><div class="head"></div><div class="neck"></div><div class="arm left"></div><div class="arm right"></div><div class="torso"></div><div class="leg left"></div><div class="leg right"></div></div><div class="stage-note">Choose clothing from your library to layer it onto the mannequin</div></div><div class="outfit-row" id="slots"></div><div class="dress-actions"><button class="btn" id="prevBtn">← Previous</button><button class="btn" id="nextBtn">Next →</button><button class="btn primary" id="saveBtn">Save outfit</button></div><div style="margin-top:16px"><strong style="font-size:13px">Saved outfits</strong><div class="saved-list" id="saved" style="margin-top:8px"><span class="sub">No saved outfits yet.</span></div></div><div class="notice"><b>Preview note:</b> This starter version layers your uploaded clothing photos over a mannequin as a visual mock-up. Photorealistic AI virtual try-on (preserving your exact pose and fitting garments naturally) needs a connected try-on AI service; it is not simulated here.</div></div></section>
 </main></div>
-<div class="modal-back" id="modal"><div class="modal"><h2 id="modalTitle">Add clothing</h2><p class="sub">Add a clear photo of one clothing item.</p><label for="itemName">Name</label><input id="itemName" placeholder="e.g. Blue vintage hoodie"><label for="itemCat">Category</label><select id="itemCat"><option>Shirts</option><option>Jackets</option><option>Shorts</option><option>Pants</option><option>Shoes</option><option>Accessories</option></select><label for="itemFile">Photo</label><input id="itemFile" type="file" accept="image/*"><div class="modal-foot"><button class="btn" id="cancelModal">Cancel</button><button class="btn primary" id="saveItem">Add to closet</button></div></div></div>
+<div class="modal-back" id="modal"><div class="modal"><h2 id="modalTitle">Add clothing</h2><p class="sub">Upload one clear, well-lit photo per clothing item.</p><label for="itemName">Name</label><input id="itemName" placeholder="e.g. Blue vintage hoodie"><label for="itemCat">Category</label><select id="itemCat"><option>Shirts</option><option>Jackets</option><option>Shorts</option><option>Pants</option><option>Shoes</option><option>Accessories</option></select><label for="itemFile">Photo</label><input id="itemFile" type="file" accept="image/*"><div class="modal-foot"><button class="btn" id="cancelModal">Cancel</button><button class="btn primary" id="saveItem">Add to closet</button></div></div></div>
 <input type="file" id="baseFile" accept="image/*" hidden>
 <script>
 const KEY='digital-closet-v1';let data=JSON.parse(localStorage.getItem(KEY)||'{"items":[],"saved":[],"base":null}');let category='All',selected={};const cats=['All','Shirts','Jackets','Shorts','Pants','Shoes','Accessories'];
