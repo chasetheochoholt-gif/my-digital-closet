@@ -67,6 +67,22 @@ header{padding:17px 20px;background:#ffffffd9;border:1px solid #ebe7e2;border-ra
 @media(max-width:800px){.shell{padding:14px 12px 30px}header{padding:14px;border-radius:16px}.panel{border-radius:17px}.stage{height:430px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
 
+
+/* Dressing-room mannequin refinement */
+.person{width:220px;height:390px;filter:drop-shadow(0 13px 18px #28223518)}
+.head{top:2px;left:87px;width:46px;height:58px;border-radius:48% 48% 44% 44%;background:linear-gradient(90deg,#5c5865,#45414e)}
+.neck{top:49px;left:101px;width:18px;height:29px;background:#514d59;border-radius:0 0 7px 7px}
+.torso{top:68px;left:49px;width:122px;height:153px;background:linear-gradient(100deg,#5a5663,#45414f 52%,#55515e);clip-path:polygon(27% 0,73% 0,88% 8%,100% 23%,87% 54%,82% 100%,18% 100%,13% 54%,0 23%,12% 8%);border-radius:22px}
+.arm{top:82px;width:33px;height:145px;background:linear-gradient(90deg,#55515e,#45414f);border-radius:18px 18px 16px 16px}
+.arm.left{left:30px;transform:rotate(7deg);clip-path:polygon(25% 0,100% 4%,82% 100%,0 100%,10% 25%)}
+.arm.right{right:30px;transform:rotate(-7deg);clip-path:polygon(0 4%,75% 0,90% 25%,100% 100%,18% 100%)}
+.leg{top:204px;width:52px;height:181px;background:linear-gradient(90deg,#514d5a,#45414e);border-radius:18px 18px 12px 12px}
+.leg.left{left:57px;transform:rotate(1deg);clip-path:polygon(7% 0,100% 0,92% 100%,12% 100%,0 12%)}
+.leg.right{right:57px;transform:rotate(-1deg);clip-path:polygon(0 0,93% 0,100% 12%,88% 100%,8% 100%)}
+.stage:after{content:"";position:absolute;bottom:20px;width:180px;height:12px;border-radius:50%;background:#4b435b12;filter:blur(7px)}
+.stage-note{z-index:6}
+@media(max-width:800px){.person{transform:scale(.94);transform-origin:center center}}
+
 </style>
 </head>
 <body><div class="shell">
