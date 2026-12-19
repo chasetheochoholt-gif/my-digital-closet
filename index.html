@@ -107,13 +107,14 @@ header{padding:17px 20px;background:#ffffffd9;border:1px solid #ebe7e2;border-ra
 @media(max-width:420px){.grid{gap:10px}.thumb{height:145px;padding:8px}.item-info{padding:10px}.item-meta{align-items:flex-start;flex-direction:column;gap:5px}}
 
 
-/* Garment preview and wardrobe item controls */
-.wear{mix-blend-mode:multiply}
-.wear.top{top:67px;left:31px;width:158px;height:158px;object-fit:contain;filter:drop-shadow(0 7px 5px #18152220);mix-blend-mode:multiply}
-.wear.outer{top:60px;left:27px;width:166px;height:174px;mix-blend-mode:multiply}
-.wear.bottom{top:188px;left:43px;width:132px;height:190px;mix-blend-mode:multiply}
-.wear.shoes{top:348px;left:31px;width:155px;height:45px;mix-blend-mode:multiply}
-.wear.accessory{top:0;left:47px;width:125px;height:78px;mix-blend-mode:multiply}
+/* Garment preview: keep uploaded photos opaque until proper background removal is available */
+.wear{mix-blend-mode:normal;opacity:1;background:transparent;object-fit:contain;filter:drop-shadow(0 5px 5px #18152218)}
+.wear.top{top:67px;left:31px;width:158px;height:158px}
+.wear.outer{top:60px;left:27px;width:166px;height:174px}
+.wear.bottom{top:188px;left:43px;width:132px;height:190px}
+.wear.shoes{top:348px;left:31px;width:155px;height:45px}
+.wear.accessory{top:0;left:47px;width:125px;height:78px}
+.stage{background:radial-gradient(ellipse at 50% 36%,#fff 0,#f8f7fa 62%,#f0edf4 100%)}
 .rename-btn{border:0;background:transparent;color:#82768f;font-size:10px;font-weight:650;padding:3px 5px;border-radius:6px;cursor:pointer}
 .rename-btn:hover{background:#f1edf7;color:#51426f}
 .item-meta{flex-wrap:wrap}
@@ -125,7 +126,7 @@ header{padding:17px 20px;background:#ffffffd9;border:1px solid #ebe7e2;border-ra
 <nav class="tabs" id="tabs"></nav>
 <main class="layout">
 <section class="panel"><div class="panel-head"><div><h2>Wardrobe library</h2><div class="sub" id="count">0 pieces in your closet</div></div><span class="sub">Select a piece to try it on</span></div><div class="library-body"><div class="tools"><input id="search" placeholder="Search your clothes…"><select id="sort" style="border:1px solid var(--line);border-radius:10px;padding:8px"><option value="new">Newest</option><option value="az">A–Z</option></select></div><div class="grid" id="grid"></div></div></section>
-<section class="panel"><div class="panel-head"><div><h2>Outfit studio</h2><div class="sub">Compose, compare, and save your looks</div></div><button class="btn" id="clearBtn">Clear look</button></div><div class="dressing"><div class="stage" id="stage"><div class="person" id="person"><div class="head"></div><div class="neck"></div><div class="arm left"></div><div class="arm right"></div><div class="torso"></div><div class="leg left"></div><div class="leg right"></div></div><div class="stage-note">Choose clothing from your library to layer it onto the mannequin</div></div><div class="outfit-row" id="slots"></div><div class="dress-actions"><button class="btn" id="prevBtn">← Previous</button><button class="btn" id="nextBtn">Next →</button><button class="btn primary" id="saveBtn">Save outfit</button></div><div style="margin-top:16px"><strong style="font-size:13px">Saved outfits</strong><div class="saved-list" id="saved" style="margin-top:8px"><span class="sub">No saved outfits yet.</span></div></div><div class="notice"><b>Preview note:</b> This starter version layers your uploaded clothing photos over a mannequin as a visual mock-up. Photorealistic AI virtual try-on (preserving your exact pose and fitting garments naturally) needs a connected try-on AI service; it is not simulated here.</div></div></section>
+<section class="panel"><div class="panel-head"><div><h2>Outfit studio</h2><div class="sub">Compose, compare, and save your looks</div></div><button class="btn" id="clearBtn">Clear look</button></div><div class="dressing"><div class="stage" id="stage"><div class="person" id="person"><div class="head"></div><div class="neck"></div><div class="arm left"></div><div class="arm right"></div><div class="torso"></div><div class="leg left"></div><div class="leg right"></div></div><div class="stage-note">Choose clothing from your library to layer it onto the mannequin</div></div><div class="outfit-row" id="slots"></div><div class="dress-actions"><button class="btn" id="prevBtn">← Previous</button><button class="btn" id="nextBtn">Next →</button><button class="btn primary" id="saveBtn">Save outfit</button></div><div style="margin-top:16px"><strong style="font-size:13px">Saved outfits</strong><div class="saved-list" id="saved" style="margin-top:8px"><span class="sub">No saved outfits yet.</span></div></div><div class="notice"><b>Preview note:</b> Preview limitation: clothing photos are shown as flat overlays. For a natural fit, photos need clean transparent backgrounds or a real AI try-on service.</div></div></section>
 </main></div>
 <div class="modal-back" id="modal"><div class="modal"><h2 id="modalTitle">Add clothing</h2><p class="sub">Upload one clear, well-lit photo per clothing item.</p><label for="itemName">Name</label><input id="itemName" placeholder="e.g. Blue vintage hoodie"><label for="itemCat">Category</label><select id="itemCat"><option>Shirts</option><option>Jackets</option><option>Shorts</option><option>Pants</option><option>Shoes</option><option>Accessories</option></select><label for="itemFile">Photo</label><input id="itemFile" type="file" accept="image/*"><div class="modal-foot"><button class="btn" id="cancelModal">Cancel</button><button class="btn primary" id="saveItem">Add to closet</button></div></div></div>
 <input type="file" id="baseFile" accept="image/*" hidden>
